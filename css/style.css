@@ -80,6 +80,18 @@ body {
 #contact #contact-content {
   text-align: center;
   color: #fff;
+  display: block;
+}
+#contact .fota {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+#fota {
+  width: 100px;
+  border-radius: 50%;
+  margin-top: 15px;
+  margin-bottom: 10px;
 }
 
 #contact #contact-content a {
